@@ -1,15 +1,15 @@
 {
- "id": "/MeidaLaMatayel",
- "name": "מידע למטייל – 27 ערים",
- "short_name": "מידע למטייל",
- "description": "מידע למטייל – 27 ערים",
+ "id": "/Athens",
+ "name": "אתונה, יוון – מידע למטייל",
+ "short_name": "אתונה",
+ "description": "אתונה, יוון – מידע למטייל",
  "start_url": "./index.html",
  "scope": "./",
  "display": "standalone",
  "orientation": "any",
  "lang": "he",
  "dir": "rtl",
- "theme_color": "#0a4f94",
+ "theme_color": "#0ea5e9",
  "background_color": "#fff8ec",
  "categories": [
   "travel"
